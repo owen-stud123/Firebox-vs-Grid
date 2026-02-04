@@ -1,0 +1,21 @@
+/* Level 2: Grid */
+
+/* Hide unused elements */
+.sidebar.right { display: none; }
+
+body {
+    display: grid;
+    min-height: 100vh;
+    grid-template-rows: auto auto 1fr auto; /* Header | Nav | Layout | Footer */
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 3fr 7fr; /* Sidebar | Main */
+    gap: 10px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .layout { grid-template-columns: 1fr; }
+}

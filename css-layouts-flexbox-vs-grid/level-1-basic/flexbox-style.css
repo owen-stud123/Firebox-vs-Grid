@@ -1,0 +1,20 @@
+/* Level 1: Flexbox */
+
+/* Hide unused elements */
+.nav, .sidebar { display: none; }
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.layout {
+    display: flex;
+    flex-direction: column;
+    flex: 1; /* Grow to fill space */
+}
+
+.main {
+    flex-grow: 1; /* Main fills remaining height */
+}

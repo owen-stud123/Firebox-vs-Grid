@@ -1,0 +1,29 @@
+/* Level 3: Flexbox */
+
+body { display: flex; flex-direction: column; min-height: 100vh; }
+
+.layout {
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+}
+
+/* Default Desktop: Left | Main | Right */
+.sidebar.left  { width: 20%; order: 1; }
+.main          { width: 60%; order: 2; }
+.sidebar.right { width: 20%; order: 3; }
+
+/* Tablet: Main on top, Sidebars below */
+@media (max-width: 900px) {
+    .main { width: 100%; order: 1; }
+    .sidebar.left { width: 50%; order: 2; }
+    .sidebar.right { width: 50%; order: 3; }
+}
+
+/* Mobile: Stack */
+@media (max-width: 600px) {
+    .sidebar, .main { width: 100%; }
+    .main { order: 2; }
+    .sidebar.left { order: 1; }
+    .sidebar.right { order: 3; }
+}

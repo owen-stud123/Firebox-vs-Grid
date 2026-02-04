@@ -1,0 +1,15 @@
+/* Level 1: Grid */
+
+/* Hide unused elements */
+.nav, .sidebar { display: none; }
+
+body {
+    display: grid;
+    min-height: 100vh;
+    grid-template-rows: auto 1fr auto; /* Header | Layout | Footer */
+}
+
+.layout {
+    display: grid;
+    /* Main fills the layout container */
+}

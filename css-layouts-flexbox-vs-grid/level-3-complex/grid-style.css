@@ -1,0 +1,36 @@
+/* Level 3: Grid */
+
+body {
+    display: grid;
+    min-height: 100vh;
+    grid-template-rows: auto auto 1fr auto;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr; /* 20% 60% 20% */
+    grid-template-areas: "left main right";
+    gap: 10px;
+}
+
+.sidebar.left { grid-area: left; }
+.main { grid-area: main; }
+.sidebar.right { grid-area: right; }
+
+/* Tablet */
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+            "main main"
+            "left right";
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .layout {
+        grid-template-columns: 1fr;
+        grid-template-areas: "left" "main" "right";
+    }
+}

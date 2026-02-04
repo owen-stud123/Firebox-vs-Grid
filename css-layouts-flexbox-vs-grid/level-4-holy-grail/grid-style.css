@@ -1,0 +1,29 @@
+/* Level 4: Grid */
+body {
+    display: grid;
+    min-height: 100vh;
+    grid-template-rows: auto auto 1fr auto;
+}
+.header { position: sticky; top: 0; z-index: 10; cursor: pointer; }
+
+.layout {
+    display: grid;
+    grid-template-columns: 200px 1fr 200px;
+    transition: 0.3s;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+
+/* JS Collapse state */
+body.collapsed .layout {
+    grid-template-columns: 0px 1fr 0px;
+}
+body.collapsed .sidebar { overflow: hidden; }
+
+@media (max-width: 768px) {
+    .layout { grid-template-columns: 1fr; }
+}
